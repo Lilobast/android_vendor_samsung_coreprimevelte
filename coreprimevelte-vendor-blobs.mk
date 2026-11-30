@@ -34,7 +34,6 @@ PRODUCT_COPY_FILES += \
 
 # RIL
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/proprietary/bin/ddexe:system/bin/ddexe \
     $(LOCAL_PATH)/proprietary/bin/at_distributor:system/bin/at_distributor \
     $(LOCAL_PATH)/proprietary/bin/at_router:system/bin/at_router \
     $(LOCAL_PATH)/proprietary/bin/cploader:system/bin/cploader \
@@ -42,21 +41,16 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/run_composite.sh:system/bin/run_composite.sh \
     $(LOCAL_PATH)/proprietary/bin/backup_log.sh:system/bin/backup_log.sh \
     $(LOCAL_PATH)/proprietary/bin/gpslpm_srv:system/bin/gpslpm_srv \
-    $(LOCAL_PATH)/proprietary/bin/mfgloader:system/bin/mfgloader \
-    $(LOCAL_PATH)/proprietary/bin/macloader:system/bin/macloader \
     $(LOCAL_PATH)/proprietary/bin/telmon:system/bin/telmon \
     $(LOCAL_PATH)/proprietary/bin/nvm:system/bin/nvm \
     $(LOCAL_PATH)/proprietary/bin/diag:system/bin/diag \
     $(LOCAL_PATH)/proprietary/bin/pppmodem:system/bin/pppmodem \
     $(LOCAL_PATH)/proprietary/bin/IMLLog:system/bin/IMLLog \
     $(LOCAL_PATH)/proprietary/bin/eeh:system/bin/eeh \
-    $(LOCAL_PATH)/proprietary/bin/nvmcp:system/bin/nvmcp \
     $(LOCAL_PATH)/proprietary/bin/tel_launch.sh:system/bin/tel_launch.sh \
     $(LOCAL_PATH)/proprietary/bin/tel_lpm.sh:system/bin/tel_lpm.sh \
     $(LOCAL_PATH)/proprietary/bin/run_composite.sh:system/bin/run_composite.sh \
-    $(LOCAL_PATH)/proprietary/bin/copy_nvm.sh:system/bin/copy_nvm.sh \
     $(LOCAL_PATH)/proprietary/bin/backup_log.sh:system/bin/backup_log.sh \
-    $(LOCAL_PATH)/proprietary/bin/prepare_param.sh:system/bin/prepare_param.sh \
     $(LOCAL_PATH)/proprietary/lib/libMILV.so:system/lib/libMILV.so \
     $(LOCAL_PATH)/proprietary/lib/libwtpsp_ss.so:system/lib/libwtpsp_ss.so \
     $(LOCAL_PATH)/proprietary/lib/libatchannel.so:system/lib/libatchannel.so \
@@ -67,10 +61,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libfactoryutil.so:system/lib/libfactoryutil.so \
     $(LOCAL_PATH)/proprietary/lib/libomission_avoidance.so:system/lib/libomission_avoidance.so
 
-# NFC
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/proprietary/lib/hw/nfc_nci.bcm2079x.PXA19xx.so:system/lib/hw/nfc_nci.bcm2079x.PXA19xx.so
-
 # Sensors
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/hw/sensors.mrvl.so:system/lib/hw/sensors.mrvl.so \
@@ -79,11 +69,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/proprietary/vendor/Khronos/OpenCL/vendors/ocl32_mrvl.icd:system/vendor/Khronos/OpenCL/vendors/ocl32_mrvl.icd \
     $(LOCAL_PATH)/proprietary/vendor/firmware/bcm2079xA2_firmware.ncd:system/vendor/firmware/bcm2079xA2_firmware.ncd \
     $(LOCAL_PATH)/proprietary/vendor/firmware/bcm2079xA2_pre_firmware.ncd:system/vendor/firmware/bcm2079xA2_pre_firmware.ncd \
-    $(LOCAL_PATH)/proprietary/vendor/media/LMspeed_508.emd:system/vendor/media/LMspeed_508.emd \
-    $(LOCAL_PATH)/proprietary/vendor/media/PFFprec_600.emd:system/vendor/media/PFFprec_600.emd 
 
 
 PRODUCT_COPY_FILES += \
@@ -92,7 +79,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libLENCMerge.so:system/lib/libLENCMerge.so \
     $(LOCAL_PATH)/proprietary/lib/libPyramidUVDNS.so:system/lib/libPyramidUVDNS.so \
     $(LOCAL_PATH)/proprietary/lib/libVSC.so:system/lib/libVSC.so \
-    $(LOCAL_PATH)/proprietary/lib/libarac.so:system/lib/libarac.so \
     $(LOCAL_PATH)/proprietary/lib/libb52sensorhal.so:system/lib/libb52sensorhal.so \
     $(LOCAL_PATH)/proprietary/lib/libcameraengine.so:system/lib/libcameraengine.so \
     $(LOCAL_PATH)/proprietary/lib/libcoda7542.so:system/lib/libcoda7542.so \
@@ -125,30 +111,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libmedialib.so:system/lib/libmedialib.so \
     $(LOCAL_PATH)/proprietary/lib/libmiscgen.so:system/lib/libmiscgen.so \
     $(LOCAL_PATH)/proprietary/lib/libovdns.so:system/lib/libovdns.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavsac.so:system/lib/libsavsac.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavscmn.so:system/lib/libsavscmn.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavsvc.so:system/lib/libsavsvc.so \
     $(LOCAL_PATH)/proprietary/lib/libscenedetect.so:system/lib/libscenedetect.so \
     $(LOCAL_PATH)/proprietary/lib/libsecnativefeature.so:system/lib/libsecnativefeature.so \
-    $(LOCAL_PATH)/proprietary/lib/libsnaace.so:system/lib/libsnaace.so \
-    $(LOCAL_PATH)/proprietary/lib/libsnamrnb.so:system/lib/libsnamrnb.so \
-    $(LOCAL_PATH)/proprietary/lib/libsnamrwb.so:system/lib/libsnamrwb.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomx263dsw.so:system/lib/libsomx263dsw.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomx264dsw.so:system/lib/libsomx264dsw.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxaacd.so:system/lib/libsomxaacd.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxaace.so:system/lib/libsomxaace.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxadpcmd.so:system/lib/libsomxadpcmd.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxamrd.so:system/lib/libsomxamrd.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxcmn.so:system/lib/libsomxcmn.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxcore.so:system/lib/libsomxcore.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxflacd.so:system/lib/libsomxflacd.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxhevcdsw.so:system/lib/libsomxhevcdsw.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxmp3d.so:system/lib/libsomxmp3d.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxmp4vdsw.so:system/lib/libsomxmp4vdsw.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxnaace.so:system/lib/libsomxnaace.so \
-    $(LOCAL_PATH)/proprietary/lib/libsomxvp8d.so:system/lib/libsomxvp8d.so \
     $(LOCAL_PATH)/proprietary/lib/libsrm.so:system/lib/libsrm.so \
-    $(LOCAL_PATH)/proprietary/lib/libsxqk.so:system/lib/libsxqk.so \
     $(LOCAL_PATH)/proprietary/lib/libstagefrighthw.so:system/lib/libstagefrighthw_stock.so\
 
 
