@@ -61,10 +61,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libfactoryutil.so:system/lib/libfactoryutil.so \
     $(LOCAL_PATH)/proprietary/lib/libomission_avoidance.so:system/lib/libomission_avoidance.so
 
-# Sensors
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/proprietary/lib/hw/sensors.mrvl.so:system/lib/hw/sensors.mrvl.so \
-
 # Vendor libs
 PRODUCT_COPY_FILES += \
 
@@ -93,21 +89,14 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libcodeccoda7542enc.so:system/lib/libcodeccoda7542enc.so \
     $(LOCAL_PATH)/proprietary/lib/libcodech263dec.so:system/lib/libcodech263dec.so \
     $(LOCAL_PATH)/proprietary/lib/libcodech263enc.so:system/lib/libcodech263enc.so \
-    $(LOCAL_PATH)/proprietary/lib/libcodech264dec.so:system/lib/libcodech264dec.so \
-    $(LOCAL_PATH)/proprietary/lib/libcodech264enc.so:system/lib/libcodech264enc.so \
-    $(LOCAL_PATH)/proprietary/lib/libcodech265dec.so:system/lib/libcodech265dec.so \
     $(LOCAL_PATH)/proprietary/lib/libcodecjpegdec.so:system/lib/libcodecjpegdec.so \
     $(LOCAL_PATH)/proprietary/lib/libcodecjpegenc.so:system/lib/libcodecjpegenc.so \
     $(LOCAL_PATH)/proprietary/lib/libcodecmp3dec.so:system/lib/libcodecmp3dec.so \
     $(LOCAL_PATH)/proprietary/lib/libcodecmpeg2dec.so:system/lib/libcodecmpeg2dec.so \
-    $(LOCAL_PATH)/proprietary/lib/libcodecmpeg4dec.so:system/lib/libcodecmpeg4dec.so \
-    $(LOCAL_PATH)/proprietary/lib/libcodecmpeg4enc.so:system/lib/libcodecmpeg4enc.so \
     $(LOCAL_PATH)/proprietary/lib/libcodecwmadec.so:system/lib/libcodecwmadec.so \
-    $(LOCAL_PATH)/proprietary/lib/libcodecwmvdec.so:system/lib/libcodecwmvdec.so \
     $(LOCAL_PATH)/proprietary/lib/libextsensorhal.so:system/lib/libextsensorhal.so \
     $(LOCAL_PATH)/proprietary/lib/libgputex.so:system/lib/libgputex.so \
     $(LOCAL_PATH)/proprietary/lib/libippimgp.so:system/lib/libippimgp.so \
-    $(LOCAL_PATH)/proprietary/lib/libippmultiexec.so:system/lib/libippmultiexec.so \
     $(LOCAL_PATH)/proprietary/lib/libmedialib.so:system/lib/libmedialib.so \
     $(LOCAL_PATH)/proprietary/lib/libmiscgen.so:system/lib/libmiscgen.so \
     $(LOCAL_PATH)/proprietary/lib/libovdns.so:system/lib/libovdns.so \
