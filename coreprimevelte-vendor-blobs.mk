@@ -26,6 +26,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libmtelif.so:system/lib/libmtelif.so \
     $(LOCAL_PATH)/proprietary/lib/libmtel.so:system/lib/libmtel.so
 
+# TEE secure storage (keystore trusted app)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/proprietary/bin/teec_sstd_ca:system/bin/teec_sstd_ca
+
 # GPU
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/egl/libEGL_MRVL.so:system/lib/egl/libEGL_MRVL.so \
